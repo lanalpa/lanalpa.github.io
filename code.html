@@ -26,6 +26,8 @@
     .dataset .cite { color: #666; font-size: 90%; }
     .code-table { max-width: 1200px; }
     .code-table td { vertical-align: middle !important; }
+    .code-table .venue { color: #666; font-size: 90%; font-style: italic; }
+    .code-table td:last-child { width: 300px; }
     .thumb { width: 240px; height: 150px; object-fit: contain; border: 1px solid #ddd; margin-right: 10px; }
     .thumb-sm { width: 128px; height: 80px; object-fit: contain; border: 1px solid #ddd; }
     @media (max-width: 600px) { .thumb { width: 128px; height: 80px; } }
@@ -172,33 +174,45 @@
     <br>
     <table class="table table-condensed code-table">
       <thead>
-        <tr><th></th><th>Year</th><th>Paper</th><th>Venue</th><th>Links</th></tr>
+        <tr><th></th><th>Year</th><th>Paper</th><th>Links</th></tr>
       </thead>
       <tbody>
-        <tr><td><img class="thumb-sm" src="images/thumbs/dynamic-mde.jpg" alt=""></td><td>2026</td><td>Geometry-aware token reduction for zero-shot monocular depth estimation</td><td>arXiv</td>
-          <td><a class="pub-link" href="https://github.com/DTU-PAS/dynamic-mde">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/dynamic-mde">model</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/sensormae.jpg" alt=""></td><td>2026</td><td>Do pretrained backbones transfer to physical sensors? (SensorMAE)</td><td>WACV 2027</td>
-          <td><a class="pub-link" href="https://github.com/DTU-PAS/sensormae">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/sensormae">model</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/parabolic.jpg" alt=""></td><td>2026</td><td>Parabolic positional encoding</td><td>NeurIPS 2026</td>
-          <td><a class="pub-link" href="https://chrisohrstrom.github.io/parabolic-position-encoding">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/parabolic-position-encoding">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/spiking.jpg" alt=""></td><td>2026</td><td>Spiking patches: asynchronous, sparse, and efficient tokens for event cameras</td><td>IROS 2026</td>
-          <td><a class="pub-link" href="https://chrisohrstrom.github.io/spiking-patches">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/spiking-patches">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/ags.jpg" alt=""></td><td>2026</td><td>Scale matters: adaptive granularity selection for cross-species 3D plant organ segmentation</td><td>CVPPA @ ECCV 2026</td>
-          <td><a class="pub-link" href="https://dtu-pas.github.io/ags-plantseg/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/ags-plantseg">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/agrifield.jpg" alt=""></td><td>2026</td><td>AgriField-40K / AgriMAE</td><td>CVPPA @ ECCV 2026</td>
-          <td><a class="pub-link" href="https://dtu-pas.github.io/agrifield40k/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/agrifield40k">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/AgriMAE">model</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/deal.jpg" alt=""></td><td>2026</td><td>Depth edge alignment loss (DEAL)</td><td>TAROS 2026</td>
-          <td><a class="pub-link" href="https://github.com/DTU-PAS/DEAL">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/clustvit.jpg" alt=""></td><td>2026</td><td>ClustViT: clustering-based token merging for semantic segmentation</td><td>ICRA 2026</td>
-          <td><a class="pub-link" href="https://github.com/DTU-PAS/clustvit">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/marigold-ssd.jpg" alt=""></td><td>2026</td><td>Need for speed: zero-shot depth completion with single-step diffusion</td><td>CVPRW 2026</td>
-          <td><a class="pub-link" href="https://dtu-pas.github.io/marigold-ssd/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/marigold-ssd">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/dynn-survey.jpg" alt=""></td><td>2026</td><td>Survey on dynamic neural networks: curated paper list</td><td>Image and Vision Computing</td>
-          <td><a class="pub-link" href="https://github.com/DTU-PAS/awesome-dynn-for-cv">paper list</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/steered.jpg" alt=""></td><td>2025</td><td>SteeredMarigold: steering diffusion towards depth completion</td><td>ICRA 2025</td>
-          <td><a class="pub-link" href="https://steeredmarigold.github.io">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/steered-marigold">code</a></td></tr>
-        <tr><td><img class="thumb-sm" src="images/thumbs/rumexleaves-centernet.jpg" alt=""></td><td>2024</td><td>Zoom in on the plant (RumexLeaves-CenterNet)</td><td>RA-L</td>
-          <td><a class="pub-link" href="https://dtu-pas.github.io/RumexLeaves/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves-CenterNet">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/dynamic-mde.jpg" alt=""></td><td>2026</td>
+          <td>Geometry-aware token reduction for zero-shot monocular depth estimation<br><span class="venue">arXiv preprint, 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2612.09212">paper</a> <a class="pub-link" href="https://github.com/DTU-PAS/dynamic-mde">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/dynamic-mde">model</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/sensormae.jpg" alt=""></td><td>2026</td>
+          <td>Do pretrained backbones transfer to physical sensors? A systematic study of multimodal initialization across the sensor stack<br><span class="venue">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2611.04034">paper</a> <a class="pub-link" href="https://github.com/DTU-PAS/sensormae">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/sensormae">model</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/parabolic.jpg" alt=""></td><td>2026</td>
+          <td>Parabolic positional encoding: A vision-centric, principled, extrapolatable, and general approach<br><span class="venue">Conference on Neural Information Processing Systems (NeurIPS), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2602.01418">paper</a> <a class="pub-link" href="https://chrisohrstrom.github.io/parabolic-position-encoding">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/parabolic-position-encoding">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/spiking.jpg" alt=""></td><td>2026</td>
+          <td>Spiking patches: Asynchronous, sparse, and efficient tokens for event cameras<br><span class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2510.26614">paper</a> <a class="pub-link" href="https://chrisohrstrom.github.io/spiking-patches">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/spiking-patches">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/ags.jpg" alt=""></td><td>2026</td>
+          <td>Scale matters: Adaptive granularity selection for cross-species 3D plant organ segmentation<br><span class="venue">CVPPA Workshop at the European Conference on Computer Vision (ECCV), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2608.17803">paper</a> <a class="pub-link" href="https://dtu-pas.github.io/ags-plantseg/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/ags-plantseg">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/agrifield.jpg" alt=""></td><td>2026</td>
+          <td>AgriField-40K: Adapting vision models to agriculture with efficient continual pretraining<br><span class="venue">CVPPA Workshop at the European Conference on Computer Vision (ECCV), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2608.07984">paper</a> <a class="pub-link" href="https://dtu-pas.github.io/agrifield40k/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/agrifield40k">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/AgriMAE">model</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/deal.jpg" alt=""></td><td>2026</td>
+          <td>Depth edge alignment loss: Dealing with depth in weakly supervised semantic segmentation<br><span class="venue">Towards Autonomous Robotic Systems Conference (TAROS), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2509.17702">paper</a> <a class="pub-link" href="https://github.com/DTU-PAS/DEAL">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/clustvit.jpg" alt=""></td><td>2026</td>
+          <td>ClustViT: Clustering-based token merging for semantic segmentation<br><span class="venue">IEEE International Conference on Robotics and Automation (ICRA), 2026</span></td>
+          <td><a class="pub-link" href="https://arxiv.org/abs/2510.01948">paper</a> <a class="pub-link" href="https://github.com/DTU-PAS/clustvit">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/marigold-ssd.jpg" alt=""></td><td>2026</td>
+          <td>Need for speed: Zero-shot depth completion with single-step diffusion<br><span class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), 2026</span></td>
+          <td><a class="pub-link" href="https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Gregorek_Need_for_Speed_Zero-Shot_Depth_Completion_with_Single-Step_Diffusion_CVPRW_2026_paper.pdf">paper</a> <a class="pub-link" href="https://dtu-pas.github.io/marigold-ssd/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/marigold-ssd">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/dynn-survey.jpg" alt=""></td><td>2026</td>
+          <td>A survey on dynamic neural networks: From computer vision to multi-modal sensor fusion<br><span class="venue">Image and Vision Computing, vol. 170, 2026</span></td>
+          <td><a class="pub-link" href="https://doi.org/10.1016/j.imavis.2026.105980">paper</a> <a class="pub-link" href="https://github.com/DTU-PAS/awesome-dynn-for-cv">paper list</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/steered.jpg" alt=""></td><td>2025</td>
+          <td>SteeredMarigold: Steering diffusion towards depth completion of largely incomplete depth maps<br><span class="venue">IEEE International Conference on Robotics and Automation (ICRA), 2025</span></td>
+          <td><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11128449">paper</a> <a class="pub-link" href="https://steeredmarigold.github.io">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/steered-marigold">code</a></td></tr>
+        <tr><td><img class="thumb-sm" src="images/thumbs/rumexleaves-centernet.jpg" alt=""></td><td>2024</td>
+          <td>Zoom in on the plant: Fine-grained analysis of leaf, stem and vein instances<br><span class="venue">IEEE Robotics and Automation Letters (RA-L), vol. 9, no. 2, 2024</span></td>
+          <td><a class="pub-link" href="https://ieeexplore.ieee.org/document/10373101">paper</a> <a class="pub-link" href="https://dtu-pas.github.io/RumexLeaves/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves-CenterNet">code</a></td></tr>
       </tbody>
     </table>
 
