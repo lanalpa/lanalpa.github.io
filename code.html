@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lazaros Nalpantidis academic website">
+  <meta name="author" content="Lazaros Nalpantidis">
+
+  <title>Lazaros Nalpantidis - Code &amp; Data</title>
+
+  <!-- Bootstrap Core CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css"
+    integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      padding-top: 70px;
+      /* Required padding for .navbar-fixed-top. Remove if using .navbar-static-top. Change if height of navigation changes. */
+    }
+    .dataset { margin-bottom: 22px; max-width: 900px; }
+    .dataset p { margin-bottom: 5px; }
+    .dataset .cite { color: #666; font-size: 90%; }
+    .code-table { max-width: 1100px; }
+    .pub-link { display: inline-block; font-size: 85%; padding: 0 7px; margin-right: 4px; border: 1px solid #990000; border-radius: 3px; color: #990000; }
+    .pub-link:hover, .pub-link:focus { background: #990000; color: #fff; text-decoration: none; }
+  </style>
+
+
+
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="images/DTU_logo_Corp_Red_RGB.png" alt="DTU Logo">
+      </a>
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Home</a>
+      </div>
+      <!-- Collect the nav links, forms, and other content for toggling -->
+      <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+        <ul class="nav navbar-nav">
+          <li><a href="research.html">Research</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="code.html">Code &amp; Data</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+        </ul>
+      </div>
+      <!-- /.navbar-collapse -->
+    </div>
+    <!-- /.container -->
+  </nav>
+
+  <!-- Page Content -->
+  <div class="container-fluid">
+
+    <p align="right"><sub>
+        [<a href="#datasets">datasets</a>] &nbsp;
+        [<a href="#code">code</a>]
+      </sub></p>
+
+    <p>Together with my group, we release datasets, code and trained models alongside our publications.
+      Most of them live on the <a href="https://github.com/DTU-PAS">DTU-PAS GitHub organization</a>
+      and the <a href="https://huggingface.co/dtu-pcas">dtu-pcas Hugging Face page</a>.
+      Links for each paper also appear on the <a href="publications.html">Publications</a> page.</p>
+
+    <a name="datasets"></a>
+    <h3>Datasets</h3>
+    <br>
+
+    <div class="dataset">
+      <h4>ShotcreteDepth <small>2026</small></h4>
+      <p>Bi-modal (stereo and depth) recordings from a shotcreting construction environment, for developing and
+        evaluating stereo matching, depth completion and depth estimation methods.</p>
+      <p class="cite">J. Gregorek, L. A. Dethlefsen, P. Schmidt, M. Essenbæk, J. F. Bentzen, and L. Nalpantidis,
+        “ShotcreteDepth: A bi-modal dataset for robust robotic depth perception in shotcrete construction
+        environments,” in TAROS, 2026.</p>
+      <a class="pub-link" href="https://data.dtu.dk/articles/dataset/ShotcreteDepth_A_Bi-modal_Dataset_for_Robust_Robotic_Depth_Perception_in_Shotcrete_Construction_Environments/32230827/1">DTU Data</a>
+      <a class="pub-link" href="https://huggingface.co/datasets/dtu-pcas/shotcrete-depth">Hugging Face</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/shotcrete-depth">code</a>
+      <a class="pub-link" href="https://arxiv.org/abs/2606.23152">paper</a>
+    </div>
+
+    <div class="dataset">
+      <h4>AgriField-40K <small>2026</small></h4>
+      <p>A field-centric agricultural image dataset curated from 17 public resources, used for continual
+        pretraining of vision models for agriculture (AgriMAE).</p>
+      <p class="cite">V. Tzouras, P. Pegios, and L. Nalpantidis, “AgriField-40K: Adapting vision models to
+        agriculture with efficient continual pretraining,” in CVPPA Workshop at ECCV, 2026.</p>
+      <a class="pub-link" href="https://huggingface.co/datasets/dtu-pcas/AgriField-40K">Hugging Face</a>
+      <a class="pub-link" href="https://dtu-pas.github.io/agrifield40k/">project page</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/agrifield40k">code</a>
+      <a class="pub-link" href="https://huggingface.co/dtu-pcas/AgriMAE">model</a>
+      <a class="pub-link" href="https://arxiv.org/abs/2608.07984">paper</a>
+    </div>
+
+    <div class="dataset">
+      <h4>ConRebSeg <small>2025</small></h4>
+      <p>Segmentation dataset for reinforced concrete construction sites, combining self-collected sequences
+        with annotated public footage.</p>
+      <p class="cite">P. Schmidt and L. Nalpantidis, “Segmentation dataset for reinforced concrete construction,”
+        Automation in Construction, vol. 171, p. 105990, 2025.</p>
+      <a class="pub-link" href="https://doi.org/10.11583/DTU.26213762">DTU Data</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/ConRebSeg">code</a>
+      <a class="pub-link" href="https://doi.org/10.1016/j.autcon.2025.105990">paper</a>
+    </div>
+
+    <div class="dataset">
+      <h4>RumexLeaves <small>2023</small></h4>
+      <p>Images of <em>Rumex obtusifolius</em> weeds with fine-grained, per-leaf annotations: pixel-level masks
+        and keypoint-guided polylines along stem and main vein.</p>
+      <p class="cite">R. Güldenring, R. Andersen, and L. Nalpantidis, “Zoom in on the plant: Fine-grained
+        analysis of leaf, stem and vein instances,” IEEE Robotics and Automation Letters, vol. 9, no. 2, 2024.</p>
+      <a class="pub-link" href="https://data.dtu.dk/articles/dataset/_strong_RumexLeaves_Dataset_introduced_by_Paper_Fine-grained_Leaf_Analysis_for_Efficient_Weeding_Robots_strong_/23659524">DTU Data</a>
+      <a class="pub-link" href="https://dtu-pas.github.io/RumexLeaves/">project page</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves">dataset tools</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves-CenterNet">code</a>
+      <a class="pub-link" href="https://arxiv.org/abs/2312.08805">paper</a>
+    </div>
+
+    <div class="dataset">
+      <h4>RumexWeeds <small>2022</small></h4>
+      <p>Real-world grassland image sequences for detecting the weeds <em>Rumex obtusifolius</em> and
+        <em>Rumex crispus</em>, recorded by a robot together with its navigation sensor data.</p>
+      <p class="cite">R. Güldenring, F. K. van Evert, and L. Nalpantidis, “RumexWeeds: a grassland dataset for
+        agricultural robotics,” Journal of Field Robotics, vol. 40, pp. 1639–1656, 2023.</p>
+      <a class="pub-link" href="https://data.dtu.dk/articles/dataset/Data_for_RumexWeeds_A_Grassland_Dataset_for_Agricultural_Robotics_/17040518">DTU Data</a>
+      <a class="pub-link" href="https://dtu-pas.github.io/RumexWeeds/">project page</a>
+      <a class="pub-link" href="https://github.com/DTU-PAS/RumexWeeds">code</a>
+      <a class="pub-link" href="https://doi.org/10.1002/rob.22196">paper</a>
+    </div>
+
+    <br>
+    <a name="code"></a>
+    <h3>Code</h3>
+    <br>
+    <table class="table table-condensed code-table">
+      <thead>
+        <tr><th>Year</th><th>Paper</th><th>Venue</th><th>Links</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2026</td><td>Geometry-aware token reduction for zero-shot monocular depth estimation</td><td>arXiv</td>
+          <td><a class="pub-link" href="https://github.com/DTU-PAS/dynamic-mde">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/dynamic-mde">model</a></td></tr>
+        <tr><td>2026</td><td>Do pretrained backbones transfer to physical sensors? (SensorMAE)</td><td>WACV 2027</td>
+          <td><a class="pub-link" href="https://github.com/DTU-PAS/sensormae">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/sensormae">model</a></td></tr>
+        <tr><td>2026</td><td>Parabolic positional encoding</td><td>NeurIPS 2026</td>
+          <td><a class="pub-link" href="https://chrisohrstrom.github.io/parabolic-position-encoding">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/parabolic-position-encoding">code</a></td></tr>
+        <tr><td>2026</td><td>Spiking patches: asynchronous, sparse, and efficient tokens for event cameras</td><td>IROS 2026</td>
+          <td><a class="pub-link" href="https://chrisohrstrom.github.io/spiking-patches">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/spiking-patches">code</a></td></tr>
+        <tr><td>2026</td><td>Scale matters: adaptive granularity selection for cross-species 3D plant organ segmentation</td><td>CVPPA @ ECCV 2026</td>
+          <td><a class="pub-link" href="https://dtu-pas.github.io/ags-plantseg/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/ags-plantseg">code</a></td></tr>
+        <tr><td>2026</td><td>AgriField-40K / AgriMAE</td><td>CVPPA @ ECCV 2026</td>
+          <td><a class="pub-link" href="https://dtu-pas.github.io/agrifield40k/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/agrifield40k">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/AgriMAE">model</a></td></tr>
+        <tr><td>2026</td><td>Depth edge alignment loss (DEAL)</td><td>TAROS 2026</td>
+          <td><a class="pub-link" href="https://github.com/DTU-PAS/DEAL">code</a></td></tr>
+        <tr><td>2026</td><td>ClustViT: clustering-based token merging for semantic segmentation</td><td>ICRA 2026</td>
+          <td><a class="pub-link" href="https://github.com/DTU-PAS/clustvit">code</a></td></tr>
+        <tr><td>2026</td><td>Need for speed: zero-shot depth completion with single-step diffusion</td><td>CVPRW 2026</td>
+          <td><a class="pub-link" href="https://dtu-pas.github.io/marigold-ssd/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/marigold-ssd">code</a></td></tr>
+        <tr><td>2026</td><td>Survey on dynamic neural networks: curated paper list</td><td>Image and Vision Computing</td>
+          <td><a class="pub-link" href="https://github.com/DTU-PAS/awesome-dynn-for-cv">paper list</a></td></tr>
+        <tr><td>2025</td><td>SteeredMarigold: steering diffusion towards depth completion</td><td>ICRA 2025</td>
+          <td><a class="pub-link" href="https://steeredmarigold.github.io">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/steered-marigold">code</a></td></tr>
+        <tr><td>2024</td><td>Zoom in on the plant (RumexLeaves-CenterNet)</td><td>RA-L</td>
+          <td><a class="pub-link" href="https://dtu-pas.github.io/RumexLeaves/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves-CenterNet">code</a></td></tr>
+      </tbody>
+    </table>
+
+  </div>
+  <!-- /.container -->
+
+  <!-- jQuery (Upgraded for security) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <!-- Bootstrap Core JavaScript (Upgraded for security) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"
+    integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
