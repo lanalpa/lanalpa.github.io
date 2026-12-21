@@ -15,15 +15,14 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css"
     integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
 
+  <!-- Shared site styles -->
+  <link rel="stylesheet" href="css/site.css">
+
   <!-- Custom CSS -->
   <style>
-    body {
-      padding-top: 70px;
-      /* Required padding for .navbar-fixed-top. Remove if using .navbar-static-top. Change if height of navigation changes. */
-    }
-    .pub-links { display: inline-block; margin-top: 3px; }
-    .pub-link { display: inline-block; font-size: 85%; padding: 0 7px; margin-right: 4px; border: 1px solid #990000; border-radius: 3px; color: #990000; }
-    .pub-link:hover, .pub-link:focus { background: #990000; color: #fff; text-decoration: none; }
+    .page ol { padding-left: 34px; }
+    .page ol > li { margin-bottom: 12px; padding-left: 4px; font-size: 15px; }
+    .page ol > li::marker { color: var(--muted); font-size: 13px; }
   </style>
 
 
@@ -55,7 +54,7 @@
         <ul class="nav navbar-nav">
           <li><a href="research.html">Research</a></li>
           <li><a href="activities.html">Activities</a></li>
-          <li><a href="publications.html">Publications</a></li>
+          <li class="active"><a href="publications.html">Publications</a></li>
           <li><a href="code.html">Code &amp; Data</a></li>
           <li><a href="teaching.html">Teaching</a></li>
         </ul>
@@ -67,23 +66,16 @@
 
 
   <!-- Page Content -->
-  <div class="container-fluid">
+  <div class="container-fluid page">
+    <header class="page-head">
+      <h1>Publications</h1>
+      <p class="lead">An always updated list of my publications can be found on <a href="https://scholar.google.com/citations?user=YAx9230AAAAJ">Google Scholar</a>.
+        Code, project pages and datasets are linked under each paper and collected on the <a href="code.html">Code &amp; Data</a> page.</p>
+      <div class="jump"><a href="#journals">Journals</a><a href="#confs">Conferences / Workshops</a><a href="#books">Books</a><a href="#editorials">Editorials</a><a href="#chapters">Book Chapters</a><a href="#theses">Theses</a><a href="#techrep">Technical Reports</a></div>
+    </header>
 
-    <p align="right"><sub>
-        [<a href="#journals">journals</a>] &nbsp;
-        [<a href="#confs">conferences/workshops</a>] &nbsp;
-        [<a href="#books">books</a>] &nbsp;
-        [<a href="#editorials">editorials</a>] &nbsp;
-        [<a href="#chapters">book chapters</a>] &nbsp;
-        [<a href="#theses">theses</a>] &nbsp;
-        [<a href="#techrep">technical reports</a>]<br>
-      </sub> </strong></p>
-    <strong>An always updated list of my publications can be found on <a
-        href="https://scholar.google.com/citations?user=YAx9230AAAAJ">Google Scholar</a>.</strong></br>
-    Code, project pages and datasets are linked under each paper and collected on the <a href="code.html">Code &amp; Data</a> page.<br>
     <a name="journals"></a>
-    <h3>Journals</h3><br>
-    <p> </p>
+    <h3>Journals</h3>
     <ol reversed="reversed">
       <li>F. Montello, R. Güldenring, S. Scardapane, and L. Nalpantidis, “A survey on dynamic neural networks: From
         computer vision to multi-modal sensor fusion,” Image and Vision Computing, vol. 170, p. 105980, 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/awesome-dynn-for-cv">paper list</a></span></li>
@@ -175,7 +167,6 @@
     <a name="confs"></a>
     <p><strong></strong> </p>
     <h3>Conferences / Workshops</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li>J. Gregorek, P. Pegios, B. D. Szakter, F. Montello, T. Kontogianni, and L. Nalpantidis, “Geometry-aware token
         reduction for zero-shot monocular depth estimation,” arXiv preprint arXiv:2612.09212, 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/dynamic-mde">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/dynamic-mde">model</a></span></li>
@@ -476,7 +467,6 @@
 
     <a name="books"></a>
     <h3>Books</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li>M. Vincze, T. Patten, H. I. Christensen, L. Nalpantidis, and M. Liu, eds., Computer Vision Systems, ICVS 2021,
         vol. 12899 of Lecture Notes in Computer Science. Springer, 2021.</li>
@@ -486,7 +476,6 @@
 
     <a name="editorials"></a>
     <h3>Editorials</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li>L. Nalpantidis, R. Detry, D. Damen, G. Bleser, M. Cakmak, and M. S. Erden, “Cognitive Robotics Systems:
         Concepts and Applications,” Guest Editorial, Journal of Intelligent and Robotic Systems, 2015.</li>
@@ -494,7 +483,6 @@
 
     <a name="chapters"></a>
     <h3>Book Chapters</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li>L. Nalpantidis, “On the use of cellular automata in
         vision-based robot exploration,” in Robots and Lattice
@@ -534,7 +522,6 @@
     </ol>
     <a name="theses"></a>
     <h3>Theses</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li>L. Nalpantidis, “Study and implementation of stereo
         vision systems for robotic applications”, PhD thesis,
@@ -548,7 +535,6 @@
     </ol>
     <a name="techrep"></a>
     <h3>Technical Reports</h3>
-    <p> </p>
     <ol reversed="reversed">
       <li> M. Kapoor, E. Katsanos, L. Nalpantidis, J. Winkler, and S. Thöns, “Structural health monitoring and
         management with unmanned aerial vehicles: Review and potentials,” Tech. Rep. BYG R-454, DTU Civil Engineering,
@@ -556,6 +542,7 @@
     </ol>
 
 
+    <footer class="site">&copy; Lazaros Nalpantidis &middot; DTU - Technical University of Denmark</footer>
   </div>
   <!-- /.container -->
 

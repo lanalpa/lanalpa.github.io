@@ -15,24 +15,24 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css"
     integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
 
+  <!-- Shared site styles -->
+  <link rel="stylesheet" href="css/site.css">
+
   <!-- Custom CSS -->
   <style>
-    body {
-      padding-top: 70px;
-      /* Required padding for .navbar-fixed-top. Remove if using .navbar-static-top. Change if height of navigation changes. */
-    }
     .dataset { margin-bottom: 22px; max-width: 900px; }
     .dataset p { margin-bottom: 5px; }
-    .dataset .cite { color: #666; font-size: 90%; }
+    .dataset .cite { color: var(--muted); font-size: 90%; }
     .code-table { max-width: 1200px; }
     .code-table td { vertical-align: middle !important; }
-    .code-table .venue { color: #666; font-size: 90%; font-style: italic; }
+    .code-table .venue { color: var(--muted); font-size: 90%; font-style: italic; }
     .code-table td:last-child { width: 300px; }
-    .thumb { width: 240px; height: 150px; object-fit: contain; border: 1px solid #ddd; margin-right: 10px; }
-    .thumb-sm { width: 128px; height: 80px; object-fit: contain; border: 1px solid #ddd; }
+    .thumb { width: 240px; height: 150px; object-fit: contain; border: 1px solid var(--line); border-radius: 10px; margin-right: 14px; }
+    .thumb-sm { width: 128px; height: 80px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; }
     @media (max-width: 600px) { .thumb { width: 128px; height: 80px; } }
-    .pub-link { display: inline-block; font-size: 85%; padding: 0 7px; margin-right: 4px; border: 1px solid #990000; border-radius: 3px; color: #990000; }
-    .pub-link:hover, .pub-link:focus { background: #990000; color: #fff; text-decoration: none; }
+    .dataset { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+    .code-table > thead > tr > th { border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+    .code-table > tbody > tr > td { border-top: 1px solid var(--line); padding: 10px 8px; }
   </style>
 
 
@@ -65,7 +65,7 @@
           <li><a href="research.html">Research</a></li>
           <li><a href="activities.html">Activities</a></li>
           <li><a href="publications.html">Publications</a></li>
-          <li><a href="code.html">Code &amp; Data</a></li>
+          <li class="active"><a href="code.html">Code &amp; Data</a></li>
           <li><a href="teaching.html">Teaching</a></li>
         </ul>
       </div>
@@ -75,21 +75,20 @@
   </nav>
 
   <!-- Page Content -->
-  <div class="container-fluid">
-
-    <p align="right"><sub>
-        [<a href="#datasets">datasets</a>] &nbsp;
-        [<a href="#code">code</a>]
-      </sub></p>
-
-    <p>Together with my group, we release datasets, code and trained models alongside our publications.
+  <div class="container-fluid page">
+    <header class="page-head">
+      <h1>Code &amp; Data</h1>
+      <p class="lead">Together with my group, we release datasets, code and trained models alongside our publications.
       Most of them live on the <a href="https://github.com/DTU-PAS">DTU-PAS GitHub organization</a>
       and the <a href="https://huggingface.co/dtu-pcas">dtu-pcas Hugging Face page</a>.
       Links for each paper also appear on the <a href="publications.html">Publications</a> page.</p>
+      <div class="jump"><a href="#datasets">Datasets</a><a href="#code">Code</a></div>
+    </header>
+
+
 
     <a name="datasets"></a>
     <h3>Datasets</h3>
-    <br>
 
     <div class="dataset media">
       <div class="media-left"><img class="thumb" src="images/thumbs/shotcrete.jpg" alt="ShotcreteDepth"></div>
@@ -171,7 +170,6 @@
     <br>
     <a name="code"></a>
     <h3>Code</h3>
-    <br>
     <table class="table table-condensed code-table">
       <thead>
         <tr><th></th><th>Year</th><th>Paper</th><th>Links</th></tr>
@@ -216,6 +214,7 @@
       </tbody>
     </table>
 
+    <footer class="site">&copy; Lazaros Nalpantidis &middot; DTU - Technical University of Denmark</footer>
   </div>
   <!-- /.container -->
 
