@@ -21,6 +21,9 @@
       padding-top: 70px;
       /* Required padding for .navbar-fixed-top. Remove if using .navbar-static-top. Change if height of navigation changes. */
     }
+    .pub-links { display: inline-block; margin-top: 3px; }
+    .pub-link { display: inline-block; font-size: 85%; padding: 0 7px; margin-right: 4px; border: 1px solid #990000; border-radius: 3px; color: #990000; }
+    .pub-link:hover, .pub-link:focus { background: #990000; color: #fff; text-decoration: none; }
   </style>
 
 
@@ -53,6 +56,7 @@
           <li><a href="research.html">Research</a></li>
           <li><a href="activities.html">Activities</a></li>
           <li><a href="publications.html">Publications</a></li>
+          <li><a href="code.html">Code &amp; Data</a></li>
           <li><a href="teaching.html">Teaching</a></li>
         </ul>
       </div>
@@ -76,12 +80,13 @@
       </sub> </strong></p>
     <strong>An always updated list of my publications can be found on <a
         href="https://scholar.google.com/citations?user=YAx9230AAAAJ">Google Scholar</a>.</strong></br>
+    Code, project pages and datasets are linked under each paper and collected on the <a href="code.html">Code &amp; Data</a> page.<br>
     <a name="journals"></a>
     <h3>Journals</h3><br>
     <p> </p>
     <ol reversed="reversed">
       <li>F. Montello, R. Güldenring, S. Scardapane, and L. Nalpantidis, “A survey on dynamic neural networks: From
-        computer vision to multi-modal sensor fusion,” Image and Vision Computing, vol. 170, p. 105980, 2026.</li>
+        computer vision to multi-modal sensor fusion,” Image and Vision Computing, vol. 170, p. 105980, 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/awesome-dynn-for-cv">paper list</a></span></li>
       <li>J. Ren, A. Mandal, R. El-khawaldeh, S. X. Leong, J. Hein, A. Aspuru-Guzik, L. Nalpantidis, and K. Darvish,
         “Context-aware computer vision for chemical reaction state detection,” Digital Discovery, vol. 5, no. 2,
         pp. 630–642, 2026.</li>
@@ -89,7 +94,7 @@
         Dinov2, LoRA and knowledge distillation for disease and weed identification,” Computers and Electronics in
         Agriculture, vol. 239, p. 110900, 2025.</li>
       <li>P. Schmidt and L. Nalpantidis, “Segmentation dataset for reinforced concrete construction,” Automation in
-        Construction, vol. 171, p. 105990, 2025.</li>
+        Construction, vol. 171, p. 105990, 2025.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/ConRebSeg">code</a> <a class="pub-link" href="https://doi.org/10.11583/DTU.26213762">dataset</a></span></li>
       <li>J. Wu, J. Ren, O. Ravn, and L. Nalpantidis, “Implications for using digital twins to enhance safety in
         warehouse 4.0 design,” Chemical Engineering Transactions, vol. 116, pp. 1–6, 2025.</li>
       <li>J. Wu, J. Ren, O. Ravn, and L. Nalpantidis, “A risk-informed design framework for functional safety system
@@ -102,7 +107,7 @@
         shotcrete digitization and automation through advanced perception, cognition, mobility and additive
         manufacturing skills,” Open Research Europe, vol. 4, p. 4, 2024.</li>
       <li>R. Güldenring, R. Andersen, and L. Nalpantidis, “Zoom in on the plant: Fine-grained analysis of leaf, stem and
-        vein instances,” IEEE Robotics and Automation Letters, vol. 9, no. 2, pp. 1588 – 1595, 2024.</li>
+        vein instances,” IEEE Robotics and Automation Letters, vol. 9, no. 2, pp. 1588 – 1595, 2024.<br><span class="pub-links"><a class="pub-link" href="https://dtu-pas.github.io/RumexLeaves/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/RumexLeaves-CenterNet">code</a> <a class="pub-link" href="https://data.dtu.dk/articles/dataset/_strong_RumexLeaves_Dataset_introduced_by_Paper_Fine-grained_Leaf_Analysis_for_Efficient_Weeding_Robots_strong_/23659524">dataset</a></span></li>
       <li>W. Yang, J. K. Crone, C. R. Lønkjær, M. M. Ribo, S. Shan, F. D. Frumosu, D. Papageorgiou, Y. Liu, L.
         Nalpantidis, and Y. Zhang, “Vision-guided robotic automation of vat polymerization additive manufacturing
         production: design, calibration and verification,” Journal of Intelligent Manufacturing and Special Equipment,
@@ -112,7 +117,7 @@
       <li>J. Li, R. Güldenring, and L. Nalpantidis, “Real-time joint-stem prediction for agricultural robots in
         grasslands using multi-task learning,” Agronomy, vol. 13, no. 9, 2023.</li>
       <li>R. Güldenring, F. K. van Evert, and L. Nalpantidis, “RumexWeeds: a grassland dataset for agricultural
-        robotics,” Journal of Field Robotics, vol. 40, pp. 1639–1656, 2023.</li>
+        robotics,” Journal of Field Robotics, vol. 40, pp. 1639–1656, 2023.<br><span class="pub-links"><a class="pub-link" href="https://dtu-pas.github.io/RumexWeeds/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/RumexWeeds">code</a> <a class="pub-link" href="https://data.dtu.dk/articles/dataset/Data_for_RumexWeeds_A_Grassland_Dataset_for_Agricultural_Robotics_/17040518">dataset</a></span></li>
       <li>J. Becktor, E. Boukas, and L. Nalpantidis, “Re-annotation of training samples for robust maritime object
         detection,” Machine Learning with Applications, p. 100411, 2022.</li>
       <li>R. E. Nielsen, D. Papageorgiou, L. Nalpantidis, B. T. Jensen, and M. Blanke, “Machine learning enhancement of
@@ -173,42 +178,42 @@
     <p> </p>
     <ol reversed="reversed">
       <li>J. Gregorek, P. Pegios, B. D. Szakter, F. Montello, T. Kontogianni, and L. Nalpantidis, “Geometry-aware token
-        reduction for zero-shot monocular depth estimation,” arXiv preprint arXiv:2612.09212, 2026.</li>
+        reduction for zero-shot monocular depth estimation,” arXiv preprint arXiv:2612.09212, 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/dynamic-mde">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/dynamic-mde">model</a></span></li>
       <li>A.-M. A. Adeniran-Lowe, B. Singh, L. A. Dethlefsen, L. Nalpantidis, and T. Kontogianni, “CARGO: Camera-frame
         adaptation by relational global distillation,” arXiv preprint arXiv:2610.01589, 2026.</li>
       <li>F. Montello, R. Güldenring, L. M. Sandby, C. K. Øhrstrøm, and L. Nalpantidis, “Do pretrained backbones
         transfer to physical sensors? A systematic study of multimodal initialization across the sensor stack,” in
-        IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027.</li>
+        IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/sensormae">code</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/sensormae">model</a></span></li>
       <li>C. K. Øhrstrøm, R. I. C. Muchacho, Y. Dong, F. Moumtzidellis, R. Güldenring, F. T. Pokorny, and L.
         Nalpantidis, “Parabolic positional encoding: A vision-centric, principled, extrapolatable, and general
-        approach,” in The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.</li>
+        approach,” in The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.<br><span class="pub-links"><a class="pub-link" href="https://chrisohrstrom.github.io/parabolic-position-encoding">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/parabolic-position-encoding">code</a></span></li>
       <li>C. K. Øhrstrøm, R. Güldenring, and L. Nalpantidis, “Spiking patches: Asynchronous, sparse, and efficient
         tokens for event cameras,” in 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),
-        2026.</li>
+        2026.<br><span class="pub-links"><a class="pub-link" href="https://chrisohrstrom.github.io/spiking-patches">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/spiking-patches">code</a></span></li>
       <li>C. Salazar and L. Nalpantidis, “Scale matters: Adaptive granularity selection for cross-species 3D plant organ
         segmentation,” in Computer Vision in Plant Phenotyping and Agriculture Workshop (CVPPA) at the European
-        Conference on Computer Vision (ECCV), 2026.</li>
+        Conference on Computer Vision (ECCV), 2026.<br><span class="pub-links"><a class="pub-link" href="https://dtu-pas.github.io/ags-plantseg/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/ags-plantseg">code</a></span></li>
       <li>V. Tzouras, P. Pegios, and L. Nalpantidis, “AgriField-40K: Adapting vision models to agriculture with
         efficient continual pretraining,” in Computer Vision in Plant Phenotyping and Agriculture Workshop (CVPPA) at
-        the European Conference on Computer Vision (ECCV), 2026.</li>
+        the European Conference on Computer Vision (ECCV), 2026.<br><span class="pub-links"><a class="pub-link" href="https://dtu-pas.github.io/agrifield40k/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/agrifield40k">code</a> <a class="pub-link" href="https://huggingface.co/datasets/dtu-pcas/AgriField-40K">dataset</a> <a class="pub-link" href="https://huggingface.co/dtu-pcas/AgriMAE">model</a></span></li>
       <li>T. Schwörer, M. B. Jensen, Z. U. Rizqi, L. Nalpantidis, and D. Chrysostomou, “From distributed AAS
         descriptions to executable non-deterministic production policies via FOND planning and behaviour trees,” in
         2026 IEEE 31st International Conference on Emerging Technologies and Factory Automation (ETFA), pp. 1–8, IEEE,
         2026.</li>
       <li>J. Gregorek, L. A. Dethlefsen, P. Schmidt, M. Essenbæk, J. F. Bentzen, and L. Nalpantidis, “ShotcreteDepth: A
         bi-modal dataset for robust robotic depth perception in shotcrete construction environments,” in Towards
-        Autonomous Robotic Systems Conference (TAROS), 2026.</li>
+        Autonomous Robotic Systems Conference (TAROS), 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/shotcrete-depth">code</a> <a class="pub-link" href="https://data.dtu.dk/articles/dataset/ShotcreteDepth_A_Bi-modal_Dataset_for_Robust_Robotic_Depth_Perception_in_Shotcrete_Construction_Environments/32230827/1">dataset</a></span></li>
       <li>P. Schmidt, V. Belagiannis, and L. Nalpantidis, “Depth edge alignment loss: Dealing with depth in weakly
-        supervised semantic segmentation,” in Towards Autonomous Robotic Systems Conference (TAROS), 2026.</li>
+        supervised semantic segmentation,” in Towards Autonomous Robotic Systems Conference (TAROS), 2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/DEAL">code</a></span></li>
       <li>F. Montello, R. Güldenring, and L. Nalpantidis, “ClustViT: Clustering-based token merging for semantic
         segmentation,” in 2026 IEEE International Conference on Robotics and Automation (ICRA), pp. 12707–12714, IEEE,
-        2026.</li>
+        2026.<br><span class="pub-links"><a class="pub-link" href="https://github.com/DTU-PAS/clustvit">code</a></span></li>
       <li>J. Gregorek, P. Pegios, N. Metzger, K. Schindler, T. Kontogianni, and L. Nalpantidis, “Need for speed:
         Zero-shot depth completion with single-step diffusion,” in IEEE/CVF Conference on Computer Vision and Pattern
-        Recognition Workshops (CVPRW), pp. 1861–1872, 2026.</li>
+        Recognition Workshops (CVPRW), pp. 1861–1872, 2026.<br><span class="pub-links"><a class="pub-link" href="https://dtu-pas.github.io/marigold-ssd/">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/marigold-ssd">code</a></span></li>
       <li>J. Gregorek and L. Nalpantidis, “Steeredmarigold: Steering diﬀusion towards depth completion of largely
         incomplete depth maps,” in 2025 IEEE International Conference on Robotics and Automation (ICRA), pp.
-        13304–13311, IEEE, 2025.</li>
+        13304–13311, IEEE, 2025.<br><span class="pub-links"><a class="pub-link" href="https://steeredmarigold.github.io">project page</a> <a class="pub-link" href="https://github.com/DTU-PAS/steered-marigold">code</a></span></li>
       <li>J. Cervera, D. Arapis, and L. Nalpantidis, “Training-free optical identifier recognition for injection-molded
         components,” in 2025 IEEE International Conference on Imaging Systems and Techniques (IST), pp. 1–6, IEEE, 2025.
       </li>

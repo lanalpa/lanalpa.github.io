@@ -2,4 +2,5 @@ https://lanalpa.github.io/index.html
 https://lanalpa.github.io/research.html
 https://lanalpa.github.io/activities.html
 https://lanalpa.github.io/publications.html
+https://lanalpa.github.io/code.html
 https://lanalpa.github.io/teaching.html
