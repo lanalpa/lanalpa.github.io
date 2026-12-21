@@ -1,5 +1,5 @@
-http://homes.m-tech.aau.dk/lanalpa/index.html
-http://homes.m-tech.aau.dk/lanalpa/research.html
-http://homes.m-tech.aau.dk/lanalpa/activities.html
-http://homes.m-tech.aau.dk/lanalpa/publications.html
-http://homes.m-tech.aau.dk/lanalpa/teaching.html
+https://lanalpa.github.io/index.html
+https://lanalpa.github.io/research.html
+https://lanalpa.github.io/activities.html
+https://lanalpa.github.io/publications.html
+https://lanalpa.github.io/teaching.html
